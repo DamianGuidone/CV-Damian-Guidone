@@ -2,6 +2,16 @@
 
 Portafolio web de Damián Guidone, Senior Full Stack .NET Developer. Sitio estático construido con HTML, CSS y JavaScript puro: sin frameworks, sin dependencias de iconos y con tipografías cargadas desde Google Fonts.
 
+## Publicar en GitHub Pages
+
+El workflow `.github/workflows/pages.yml` publica el sitio automáticamente al hacer push a `main` o al ejecutarlo manualmente desde GitHub Actions.
+
+1. En el repositorio, abrir **Settings → Pages**.
+2. En **Build and deployment**, seleccionar **GitHub Actions** como fuente.
+3. Hacer push a `main` y comprobar el resultado en la pestaña **Actions**.
+
+No requiere compilación ni instalación de dependencias. El sitio conserva rutas relativas para funcionar tanto en un dominio propio como en una URL de proyecto de GitHub Pages.
+
 ## Estructura
 
 - `index.html` — contenido y estructura (hero, core stack, casos de estudio, trayectoria, contacto).
