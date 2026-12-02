@@ -1012,10 +1012,40 @@ button, input, textarea { font: inherit; }
     *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
 }
 
-
 /* ---------------- Ajustes de contenido 2026 ---------------- */
 .hero-facts dd { max-width: 30ch; }
 .case-card .case-block p { text-wrap: pretty; }
 @media (min-width: 1101px) {
     .stack-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+/* ============================================================
+   AJUSTES 2026-B — Versión Engineering Manager (Hands-On)
+   Qué cambia y por qué:
+   1. hero-facts dd: los textos de LIDERAZGO/IA son más largos
+      que los del perfil developer anterior; 30ch cortaba frases.
+   2. stack-card min-height: las cards de People Leadership e IA
+      tienen párrafos de 4 líneas; 320px evita desbordes visuales.
+   3. case-card--featured: el Caso 01 ahora tiene 4 case-blocks
+      (se sumó "IA EN EL DÍA A DÍA"); se ajusta el aside para que
+      los 5 pasos del flujo + 3 métricas no queden apretados.
+   4. Caso 02 con 5 case-blocks: se permite que las cards del
+      grid de 2 columnas se estiren sin recortar contenido.
+   No se modifican colores, tipografías ni estructura responsive.
+   ============================================================ */
+
+.hero-facts dd { max-width: 34ch; }
+
+.stack-card { min-height: 320px; }
+
+.case-card { min-height: 0; }
+
+.case-feature-aside { padding: 26px 24px 24px; }
+.case-feature-aside .flow-stack { gap: 12px; }
+
+/* La métrica "3×1" y "2 AÑOS" son texto, no solo número:
+   se reduce el tamaño para que no rompa el layout del grid. */
+.metric-value { letter-spacing: -.01em; }
+@media (max-width: 620px) {
+    .metric-value { font-size: 15px; }
 }

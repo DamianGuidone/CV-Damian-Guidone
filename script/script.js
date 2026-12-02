@@ -1,3 +1,12 @@
+/* ============================================================
+   DAMIÁN GUIDONE — Interacciones del portafolio
+   Compatibilidad: versión Engineering Manager (Hands-On) 2026-B.
+   Los IDs y clases usados (siteHeader, navToggle, mainNav,
+   contactForm, formStatus, year / is-scrolled, is-open, is-active)
+   se mantienen idénticos en el nuevo HTML: este archivo NO requiere
+   modificaciones por el cambio de contenido.
+   ============================================================ */
+
 (function () {
     'use strict';
 
