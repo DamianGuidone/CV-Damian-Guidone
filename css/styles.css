@@ -1011,3 +1011,11 @@ button, input, textarea { font: inherit; }
     html { scroll-behavior: auto; }
     *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
 }
+
+
+/* ---------------- Ajustes de contenido 2026 ---------------- */
+.hero-facts dd { max-width: 30ch; }
+.case-card .case-block p { text-wrap: pretty; }
+@media (min-width: 1101px) {
+    .stack-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}

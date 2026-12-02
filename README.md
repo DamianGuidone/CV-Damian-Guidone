@@ -1,35 +1,57 @@
-# Guidone Damián — Portafolio profesional
+# Damián Guidone — Portafolio profesional
 
-Portafolio web de Damián Guidone, Senior Full Stack .NET Developer. Sitio estático construido con HTML, CSS y JavaScript puro: sin frameworks, sin dependencias de iconos y con tipografías cargadas desde Google Fonts.
+Sitio web profesional estático de Damián Guidone. Presenta experiencia, especialidades técnicas y casos de estudio de desarrollo Full Stack, arquitectura de software, SQL Server y herramientas para desarrolladores.
 
-## Publicar en GitHub Pages
+## Tecnologías
 
-El workflow `.github/workflows/pages.yml` publica el sitio automáticamente al hacer push a `main` o al ejecutarlo manualmente desde GitHub Actions.
+- HTML5 semántico
+- CSS3 responsive con variables de diseño
+- JavaScript vanilla, sin frameworks ni dependencias de ejecución
+- Google Fonts: Inter, Plus Jakarta Sans y JetBrains Mono
+- GitHub Actions y GitHub Pages para publicación
 
-1. En el repositorio, abrir **Settings → Pages**.
+## Publicación en GitHub Pages
+
+El workflow `.github/workflows/pages.yml` publica el sitio al hacer push a `main` o al ejecutarlo manualmente desde GitHub Actions.
+
+1. Abrir **Settings → Pages** en el repositorio.
 2. En **Build and deployment**, seleccionar **GitHub Actions** como fuente.
-3. Hacer push a `main` y comprobar el resultado en la pestaña **Actions**.
+3. Hacer push a `main` y comprobar el resultado en **Actions**.
 
-No requiere compilación ni instalación de dependencias. El sitio conserva rutas relativas para funcionar tanto en un dominio propio como en una URL de proyecto de GitHub Pages.
+No requiere compilación ni instalación de dependencias. Se utilizan rutas relativas para que el sitio funcione tanto en un dominio propio como en una URL de proyecto de GitHub Pages.
 
 ## Estructura
 
-- `index.html` — contenido y estructura (hero, core stack, casos de estudio, trayectoria, contacto).
-- `css/styles.css` — sistema visual: paleta navy, tipografías, conectores de red y diseño responsive.
-- `script/script.js` — navegación móvil, sección activa y formulario de contacto vía `mailto:`.
-- `assets/damian-guidone.jpg` — retrato profesional.
-- `assets/CV_Damian_Guidone_Senior_NET.pdf` — CV descargable.
-- `assets/og-image.png` — tarjeta social de 1200 × 630 px para Open Graph y Twitter.
-- `assets/favicon.svg` — favicon con monograma DG.
+```text
+.
+├── index.html
+├── README.md
+├── css/
+│   └── styles.css
+├── script/
+│   └── script.js
+└── assets/
+    ├── damian-guidone.jpg
+    ├── CV_Damian_Guidone_Senior_NET.pdf
+    ├── og-image.png
+    └── favicon.svg
+```
 
-> Al publicar en un dominio propio, reemplazar las rutas relativas de `og:image` y `twitter:image` por URLs absolutas para que LinkedIn y las demás plataformas generen la vista previa correctamente.
+> La carpeta `assets/` contiene recursos existentes del repositorio. Al reemplazar los archivos de código, conservá esos recursos y sus nombres para que las rutas continúen funcionando. Actualizá el PDF cuando tengas el CV definitivo.
 
-## Ver el sitio
+## Desarrollo local
 
-Abrir `index.html` en el navegador o servir la carpeta:
+Abrir `index.html` directamente o iniciar un servidor local:
 
 ```bash
 python -m http.server 4173
 ```
 
 Luego visitar `http://localhost:4173/`.
+
+## Notas de mantenimiento
+
+- Los datos estructurados `Person`, metadatos Open Graph y Twitter se encuentran en `index.html`.
+- El formulario de contacto prepara un correo mediante `mailto:`; no envía información a un servidor.
+- El año del footer se actualiza automáticamente con JavaScript.
+- Las métricas se presentan dentro de los casos de estudio correspondientes, no como cifras globales en la presentación inicial.
