@@ -2,6 +2,15 @@
 
 Sitio web profesional estático de Damián Guidone. Presenta experiencia, especialidades técnicas y casos de estudio de desarrollo Full Stack, arquitectura de software, SQL Server y herramientas para desarrolladores.
 
+## Perfil
+
+- **Stack principal:** C#/.NET 10, ASP.NET Core Web API, React, TypeScript, SQL Server, PostgreSQL, Docker, Swagger/OpenAPI, Polly.
+- **Backend adicional:** Python (Django, Flask, FastAPI); Angular e Ionic en proyectos.
+- **Seguridad y acceso:** autenticación JWT, BCrypt, MFA TOTP y permisos granulares por rol/acción (en la plataforma de gestión propia).
+- **Arquitectura y calidad:** Clean Architecture, SOLID, CI/CD (Azure DevOps, GitHub Actions), pruebas unitarias, de integración y de estrés.
+- **IA aplicada al desarrollo:** coding agents con revisión humana y validación automatizada.
+- **Contacto:** damianguidone@gmail.com · LinkedIn: https://www.linkedin.com/in/guidone-damian · GitHub: https://github.com/DamianGuidone
+
 ## Tecnologías
 
 - HTML5 semántico
