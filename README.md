@@ -32,7 +32,8 @@ No requiere compilación ni instalación de dependencias. Se utilizan rutas rela
 │   └── script.js
 └── assets/
     ├── damian-guidone.jpg
-    ├── CV_Damian_Guidone_Senior_NET.pdf
+    ├── CV_Damian_Guidone.pdf
+    ├── Talentview3D.pdf
     ├── og-image.png
     └── favicon.svg
 ```
